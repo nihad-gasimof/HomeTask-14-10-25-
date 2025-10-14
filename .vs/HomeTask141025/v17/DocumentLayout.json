@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Nihad\\OneDrive\\Desktop\\HomeTask141025\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3CAB1391-3A7C-4093-81C8-9DD57514F1C9}|HomeTask141025\\HomeTask141025.csproj|c:\\users\\nihad\\onedrive\\desktop\\hometask141025\\hometask141025\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CAB1391-3A7C-4093-81C8-9DD57514F1C9}|HomeTask141025\\HomeTask141025.csproj|solutionrelative:hometask141025\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Nihad\\OneDrive\\Desktop\\HomeTask141025\\HomeTask141025\\Program.cs",
+              "RelativeDocumentMoniker": "HomeTask141025\\Program.cs",
+              "ToolTip": "C:\\Users\\Nihad\\OneDrive\\Desktop\\HomeTask141025\\HomeTask141025\\Program.cs",
+              "RelativeToolTip": "HomeTask141025\\Program.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T18:42:17.607Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

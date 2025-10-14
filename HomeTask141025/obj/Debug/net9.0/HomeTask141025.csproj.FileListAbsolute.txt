@@ -1,0 +1,15 @@
+C:\Users\Nihad\OneDrive\Desktop\HomeTask141025\HomeTask141025\bin\Debug\net9.0\HomeTask141025.exe
+C:\Users\Nihad\OneDrive\Desktop\HomeTask141025\HomeTask141025\bin\Debug\net9.0\HomeTask141025.deps.json
+C:\Users\Nihad\OneDrive\Desktop\HomeTask141025\HomeTask141025\bin\Debug\net9.0\HomeTask141025.runtimeconfig.json
+C:\Users\Nihad\OneDrive\Desktop\HomeTask141025\HomeTask141025\bin\Debug\net9.0\HomeTask141025.dll
+C:\Users\Nihad\OneDrive\Desktop\HomeTask141025\HomeTask141025\bin\Debug\net9.0\HomeTask141025.pdb
+C:\Users\Nihad\OneDrive\Desktop\HomeTask141025\HomeTask141025\obj\Debug\net9.0\HomeTask141025.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nihad\OneDrive\Desktop\HomeTask141025\HomeTask141025\obj\Debug\net9.0\HomeTask141025.AssemblyInfoInputs.cache
+C:\Users\Nihad\OneDrive\Desktop\HomeTask141025\HomeTask141025\obj\Debug\net9.0\HomeTask141025.AssemblyInfo.cs
+C:\Users\Nihad\OneDrive\Desktop\HomeTask141025\HomeTask141025\obj\Debug\net9.0\HomeTask141025.csproj.CoreCompileInputs.cache
+C:\Users\Nihad\OneDrive\Desktop\HomeTask141025\HomeTask141025\obj\Debug\net9.0\HomeTask141025.sourcelink.json
+C:\Users\Nihad\OneDrive\Desktop\HomeTask141025\HomeTask141025\obj\Debug\net9.0\HomeTask141025.dll
+C:\Users\Nihad\OneDrive\Desktop\HomeTask141025\HomeTask141025\obj\Debug\net9.0\refint\HomeTask141025.dll
+C:\Users\Nihad\OneDrive\Desktop\HomeTask141025\HomeTask141025\obj\Debug\net9.0\HomeTask141025.pdb
+C:\Users\Nihad\OneDrive\Desktop\HomeTask141025\HomeTask141025\obj\Debug\net9.0\HomeTask141025.genruntimeconfig.cache
+C:\Users\Nihad\OneDrive\Desktop\HomeTask141025\HomeTask141025\obj\Debug\net9.0\ref\HomeTask141025.dll
